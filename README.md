@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# SOLTEG - REPOSITORIOS PRINCIPALES
+## INCLUYE:
+
+### SITIO PRINCIPAL
+### APP PARA CELULARES
+
+
